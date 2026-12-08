@@ -16,7 +16,7 @@
 <p align="center">
 <img width="370" height="370" alt="ezgif-6031198c5df042ee" src="https://github.com/user-attachments/assets/0e32b54c-9594-418a-bae3-59f314b0f667" /> </p> </br>
 <p align="center"> hi im krow i play a lot of games  </br>
-snufkin is literally me irl. </br>
+kinlist- vee (dandys world) snufkin (moominvalley) link (legend of zelda) obi-wan kenobi (star wars) seven (deadlock) wirt (over the garden wall) cecil (night vale)  </br>
 some of the activites i get up to are minecraft, overwatch, team fortress 2, running a tiktok, and making art. </br>
 if you think you know me elsewhere whisper me </br>
 c+h and w2i always im 90% of the time afk using an autoclicker </br>
